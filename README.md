@@ -2,9 +2,8 @@
 
 <h3><img src="assets/titulo-sobre.svg" alt="Sobre mim"></h3>
 
-Estudo Engenharia de Computação na SETREM e trabalho na Migrate, com suporte e integração de documentos fiscais eletrônicos.
+Acadêmico de Engenharia de Computação na SETREM, trabalho na Migrate Brasil, com suporte e integração de documentos fiscais eletrônicos.
 
-Programo em C# com .NET e em TypeScript com React, usando PostgreSQL no banco de dados.
 
 <h3><img src="assets/titulo-ferramentas.svg" alt="Ferramentas"></h3>
 
