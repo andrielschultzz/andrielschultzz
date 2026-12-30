@@ -30,7 +30,7 @@ Docker, Kubernetes, GitHub Actions, Git, Postman e SoapUI
 
 **Inteligência artificial**<br>
 <img src="assets/ollama.svg" alt="" height="48"> <img src="assets/gemini.svg" alt="" height="48"><br>
-Ollama, Gemini e RAG com pgvector
+Ollama, Gemini API e RAG com pgvector
 
 <h3><img src="assets/titulo-contato.svg" alt="Contato"></h3>
 
