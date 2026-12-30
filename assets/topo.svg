@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-labelledby="titulo">
+  <title id="titulo">Andriel Schultz, estudante de Engenharia de Computação</title>
+
+  <defs>
+    <linearGradient id="azul" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3069" />
+      <stop offset="1" stop-color="#1f6feb" />
+    </linearGradient>
+
+    <clipPath id="digitacao">
+      <rect x="40" y="36" width="490" height="74">
+        <animate
+          attributeName="width"
+          calcMode="discrete"
+          dur="1.6s"
+          values="0;31;62;94;125;156;187;218;250;281;312;343;374;406;437;490"
+        />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    text {
+      fill: #ffffff;
+      font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+    }
+
+    .nome {
+      font-size: 52px;
+      font-weight: 700;
+    }
+
+    .frase {
+      font-size: 26px;
+      opacity: 0;
+      animation: alternar 12s infinite;
+    }
+
+    .frase-1 {
+      opacity: 1;
+    }
+
+    .frase-2 {
+      animation-delay: 4s;
+    }
+
+    .frase-3 {
+      animation-delay: 8s;
+    }
+
+    .cursor {
+      fill: #ffffff;
+      animation: piscar 1s steps(1) infinite;
+    }
+
+    .onda {
+      animation: balancar 9s ease-in-out infinite alternate;
+    }
+
+    @keyframes alternar {
+      0% { opacity: 0; }
+      3%, 30% { opacity: 1; }
+      33%, 100% { opacity: 0; }
+    }
+
+    @keyframes piscar {
+      50% { opacity: 0; }
+    }
+
+    @keyframes balancar {
+      to { transform: translateX(-120px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .frase, .cursor, .onda { animation: none; }
+    }
+  </style>
+
+  <path class="onda" fill="url(#azul)" opacity="0.45" d="M0 0H930V182C800 225 690 225 570 197S340 158 230 192S75 216 0 197Z" />
+  <path fill="url(#azul)" d="M0 0H800V168C690 206 585 197 472 173S256 154 152 178S48 187 0 178Z" />
+
+  <text class="nome" x="40" y="90" textLength="468" lengthAdjust="spacingAndGlyphs" clip-path="url(#digitacao)">Andriel Schultz</text>
+
+  <rect class="cursor" x="516" y="48" width="4" height="50">
+    <animate
+      attributeName="x"
+      calcMode="discrete"
+      dur="1.6s"
+      values="42;73;104;136;167;198;229;260;292;323;354;385;416;448;479;516"
+    />
+  </rect>
+
+  <text class="frase frase-1" x="40" y="138">Estudante de Engenharia de Computação</text>
+  <text class="frase frase-2" x="40" y="138">Suporte e integração de documentos fiscais</text>
+  <text class="frase frase-3" x="40" y="138">C#, TypeScript, Python e PostgreSQL</text>
+</svg>

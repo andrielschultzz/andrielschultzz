@@ -1,0 +1,37 @@
+name: Cobrinha
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cobrinha
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Gerar animação
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha-claro.svg?color_snake=#0a3069&color_dots=#ebedf0,#b6d4fe,#79b0fb,#388bfd,#1158c7
+            dist/cobrinha-escuro.svg?color_snake=#79c0ff&color_dots=#161b22,#0c2d6b,#1158c7,#1f6feb,#388bfd
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
